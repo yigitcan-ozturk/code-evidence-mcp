@@ -64,3 +64,7 @@ Semantic similarity is useful for retrieval, but similarity is not proof of impa
 ## Status
 
 Experimental v0.1.
+
+## Commercial support and collaboration
+
+For scoped engineering support, integration enquiries or technical collaboration, contact **info@pamilanga.com** or visit [PAMILANGA LIMITED](https://www.pamilanga.com). Existing license terms remain unchanged.
